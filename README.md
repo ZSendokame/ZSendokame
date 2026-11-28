@@ -1,3 +1,8 @@
+# Discord
+I lost my account, my new name is tuliustrivinnus (As the character from chilean puppet show *31 Minutos*)
+
+If we were friends there, add me, as I have also lost everyone.
+
 ### Hello there
 
 Hi! I'm Sendokame, a 18 years old "programmer". I started at the age of 12 with **Batch**.<br>
@@ -11,6 +16,7 @@ I have taken a long hiatus from coding, each project that does get uploaded is, 
 - Python
 - JavaScript
 - PowerShell
+- Starting to know Bash in depth
 
 #### Technologies
 - HTML

@@ -1,7 +1,7 @@
 # Discord
 I lost my account, my new name is tuliustrivinnus (As the character from chilean puppet show *31 Minutos*)
 
-If we were friends there, add me, as I have also lost everyone.
+If we were friends there, add me, as I have also lost everyone. Everyone who wants to ask a question or two, is also welcome!
 
 ### Hello there
 

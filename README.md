@@ -16,7 +16,7 @@ I have taken a long hiatus from coding, each project that does get uploaded is, 
 - Python
 - JavaScript
 - PowerShell
-- Starting to know Bash in depth
+- Getting to know Bash in-depth
 
 #### Technologies
 - HTML
